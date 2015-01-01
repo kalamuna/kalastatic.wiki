@@ -27,4 +27,4 @@ Most commonly we will be forking the public repo to a private space, but that pr
 
 Travis/Pantheon integration requires an RSA key that at least has read access to your GitHub repo and write access to Pantheon's git repo. On the Pantheon side, you will need to add the kalacommitbot user to the team on the upstream target
 
-![Pantheon team](https://www.evernote.com/shard/s195/sh/8e23fb60-093c-4b99-959f-1df7c4a9b497/2d1afd2e97f7f54a6cd9d50d1cc96da0)
+![Pantheon team](https://www.evernote.com/shard/s195/sh/8e23fb60-093c-4b99-959f-1df7c4a9b497/2d1afd2e97f7f54a6cd9d50d1cc96da0/deep/0/Pantheon-Dashboard.png)
