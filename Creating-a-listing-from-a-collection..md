@@ -34,9 +34,7 @@ and in our template html
     </section>
 ```
 
-note the use of "with article only" which passes just that object to the template (reducing memory overhead) it also allows one to access subkeys directly (so {{title}} not {{article.title}}) in the partial:
-
-./partials/teaser.html
+The partial ./partials/teaser.html
 ```
 <article class="teaser">
   <div class="wrapper">
@@ -48,3 +46,5 @@ note the use of "with article only" which passes just that object to the templat
   </div>
 </article>
 ```
+Note the use of "with article only" which passes just that object to the template (reducing memory overhead) it also allows one to access subkeys directly (so {{title}} not {{article.title}}) in the partial:
+
