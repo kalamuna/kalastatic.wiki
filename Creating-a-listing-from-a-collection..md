@@ -1,6 +1,6 @@
-In your metalsmith.json
-
 Create your collection (we like to let the folder structure do the filtering)
+
+In your metalsmith.json
 ```
     "metalsmith-collections": {
       "articles": {
@@ -47,4 +47,3 @@ The partial ./partials/teaser.html
 </article>
 ```
 Note the use of "with article only" which passes just that object to the template (reducing memory overhead) it also allows one to access subkeys directly (so {{title}} not {{article.title}}) in the partial:
-
