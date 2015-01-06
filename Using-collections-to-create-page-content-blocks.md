@@ -1,4 +1,4 @@
-The Metalsmith plugin one would thing to use for icnluding content partials: https://www.npmjs.com/package/metalsmith-include
+The Metalsmith plugin one would thing to use for including content partials: https://www.npmjs.com/package/metalsmith-include
 is broken, don't use it!
 
 We can leverage collections to do this somewhat cleanly:
