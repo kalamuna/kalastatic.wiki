@@ -35,3 +35,6 @@ assets
 ```
 And it would scaffold out a site, with the partials and includes in place, the assets folder scaffolded and metalsmith.json with a styleguide, and prototype ready.
 
+
+Yeoman could probably do a lot of this sort of thing.
+Here's a metalsmith project scaffolding example that does soemthing quite simple https://github.com/segmentio/metalsmith/tree/master/examples/project-scaffolder
