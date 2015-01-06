@@ -38,3 +38,6 @@ And it would scaffold out a site, with the partials and includes in place, the a
 
 Yeoman could probably do a lot of this sort of thing.
 Here's a metalsmith project scaffolding example that does soemthing quite simple https://github.com/segmentio/metalsmith/tree/master/examples/project-scaffolder
+
+Here are is some documentation of some such patterns, we can build a whole ready to use library:
+https://drive.google.com/folderview?id=0B6sweyW2_IqFU1FaT2xldU1mTGM&usp=sharing
