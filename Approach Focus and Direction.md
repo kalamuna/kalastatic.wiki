@@ -1,5 +1,3 @@
-## Approach, Focus and Direction
-
 We should come to broad agreements as to what use cases we're serving, map-out some conventions and generally create a document we can refer back to for guidance in the process.
 
 Proposed Use Case A: a Pattern Libary for rapid-responsive-wireframing/prototyping and design.
