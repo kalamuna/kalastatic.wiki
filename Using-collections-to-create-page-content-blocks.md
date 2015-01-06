@@ -10,7 +10,7 @@ In your metalsmith.json, create a collection you want your contentblock to live 
       }
 ```
 
-in your partial:
+in your partial (eg. ./partials/generic-copy-block.html):
 ```
 <div classs="copy-block generic">
  <h3 class="block-title">{{title|safe}}</h3>
@@ -20,7 +20,7 @@ in your partial:
 </div>
 ```
 
-in your template...
+in your template (eg ./templates/about.html):
 ```
   {% for key, block in collections.aboutPageIntroBlock %}
     {% include "./partials/generic-copy-block.html" with block only%}
