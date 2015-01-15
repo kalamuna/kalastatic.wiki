@@ -43,4 +43,4 @@ https://drive.google.com/folderview?id=0B6sweyW2_IqFU1FaT2xldU1mTGM&usp=sharing
 
 
 ### Use Case B
-A presentation frontend for a headless drupal 8 site that outputs json.
+A presentation frontend for a headless drupal 8 site that outputs json — Just sayin'
