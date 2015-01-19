@@ -19,6 +19,12 @@ We'll need to deal with this and document it here.
 Most commonly we will be forking the public repo to a private space, but that private repo may become public at some time, or may start out public too.
 
 ### Private Repos
+
+1. Configure the repository variables as needed
+2. Head over to https://magnum.travis-ci.com
+3. Find the repository, or add it
+4. Upload the SSH key in Travis
+
 ### Public Repos
 
 
