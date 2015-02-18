@@ -13,6 +13,9 @@ Each module is its own file (eg. 'about.js') and the filename is the lowercase v
 
 Passing window and undefined as arguments has the benefit of replacing those variables when uglified, ('a' < 'window') shaving off a few bytes here and there, improving UX, saving bandwidth, etc.
 
+### Reusable code
+Frequently used reusable code goes into 'static function' in the kala namespace here: https://github.com/kalamuna/kalastatic/blob/master/src/js/utils.js
+We may want to rename it kala_utils, or just kala.js
 
 ### OOP
 Within the module, its sometimes desirable to work with object oriented code.
