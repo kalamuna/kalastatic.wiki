@@ -15,13 +15,13 @@ Passing window and undefined as arguments has the benefit of replacing those var
 
 
 ### OOP
-```
 Within the module, its sometimes desirable to work with object oriented code.
 This helps readability and maintainability, but isn't required. 
 It also allows you to call methods from within the Class' scope using the 'this' keyword (eg. this.doSomething())
 And the following pattern seems to work well:
 
 ```
+
 (function(moduleName,$,window,undefined){
 
   kalaStatic.About = function() {
