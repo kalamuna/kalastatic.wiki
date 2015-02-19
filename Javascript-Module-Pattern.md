@@ -32,8 +32,11 @@ And the following pattern seems to work well:
   }
   
   /* 
-Assigning p to the Modules prototype is just makes for less typing, it results in smaller files, and so long as we keep to one module per file, there should be no problem.
-  */
+   * Assigning p to the Modules prototype is just makes 
+   * for less typing, it results in smaller files, and 
+   * so long as we keep to one module per file, there should 
+   * be no problem.
+   */
 
   var p = kalaStatic.About.prototype;
   p.contructor = kalaStatic.About;
@@ -47,15 +50,20 @@ Assigning p to the Modules prototype is just makes for less typing, it results i
   }
 
   /*
-we're putting our JS at the end of the file these days so $(document).ready isn't strictly necessary, but maybe best practice.
-  */
+   * We're putting our JS at the end of the file these days 
+   * so $(document).ready isn't strictly necessary, but maybe 
+   * best practice.
+   */
   $(document).ready(function() {
   
   /* 
-for js that we only want to instantiate on certain pages, we make sure the body tag has the corresponding class name (this is a kalastatic html.html convention:
-//<body class="{% if page_slug %}{{page_slug}}{% else %}{{title|slug}}{% endif %}"> 
-in this case we're assuming the src/about.md has page_slug defined in the frontmatter 'page-about' and not say 'about-us' )
-  */
+   * For js that we only want to instantiate on certain pages, 
+   * we make sure the body tag has the corresponding class name 
+   * (this is a kalastatic html.html convention:
+   * <body class="{% if page_slug %}{{page_slug}}{% else %}{{title|slug}}{% endif %}">
+   * in this case we're assuming the src/about.md has page_slug 
+   * defined in the frontmatter 'page-about' and not say 'about-us' )
+   */
   if( $("body").hasClass('page-about') ){
     kalaStatic.about = new kalaStatic.About();
   });
