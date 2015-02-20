@@ -4,7 +4,7 @@ Kalastatic is a prototyping framework.
 
 It can be (and has been) used to build beautifully crafted static sites at [Kalamuna](https://www.kalamuna.com).
 
-However, its primary purpose is to put into practice [atomic web design](http://bradfrost.com/blog/post/atomic-web-design) principles to produce a (living styleguide)[http://www.webdesignerdepot.com/2014/09/how-to-make-your-code-easily-maintainable-with-living-style-guides] that can be used guide back-end implementations in a framework agnostic approach.
+However, its primary purpose is to put into practice [atomic web design](http://bradfrost.com/blog/post/atomic-web-design) principles to produce a [living styleguide](http://www.webdesignerdepot.com/2014/09/how-to-make-your-code-easily-maintainable-with-living-style-guides) that can be used guide back-end implementations in a framework agnostic approach.
 
 As such, it serves as a point of convergence between front-end development, back-end development, and content strategy.
 
@@ -28,6 +28,9 @@ _**Kalastatic** is currently experimental. Development is not guaranteed backwar
 * Development
   * Easy installation, with minimal dependencies
   * Automated download of Bootstrap and other dependencies
+* Design
+  * documented component library
+  * template variations
 
 ## KalaStatic-Inspired Sites
 
