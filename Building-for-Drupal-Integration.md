@@ -1,0 +1,10 @@
+When building a static site with Kalastatic that is going to end up being used in a Drupal theme it's important to keep in mind the sort of markup and dynamic content that Drupal is going to generate in various circumstances so that the css that you write is able to work for Drupal, the style guide as well as the static site.
+
+Generally the Kalastatic site would be being built at the beginning of a project and as such many of the architectural decisions may be yet to be made. However most of us know Drupal well and should be able to make a good guess as to where in Drupal a particular element will be coming from and adjust the static markup accordingly. 
+
+Some examples:
+Images (other than those in headers/footers) are likely to be a field on an entity so therefore you need to use an img tag instead of a background image in the css.
+Form elements are particularly painful to change the markup/get classes on in Drupal so try to avoid extreme customisation if possible. 
+Try to avoid using fixed heights and widths for your layout without thinking about the dynamic nature of the content inside.  
+
+The markup that Drupal generates is usually far more verbose than desired by most front end enthusiasts but often pragmatism needs to rule often when it comes to these things because taming Drupal’s markup can be difficult. 
