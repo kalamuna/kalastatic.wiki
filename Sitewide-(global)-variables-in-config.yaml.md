@@ -1,4 +1,4 @@
-config.yaml is where sitewide (global) variables may be.
+config.yaml is where sitewide (global) variables live, it's a simple [yaml structure](http://docs.ansible.com/YAMLSyntax.html)
 
 ```
 title: KalaStatic
