@@ -1,4 +1,4 @@
-# For Apache || nginx
+# For Apache or nginx
 
 1. Customize the `src/404.md` file
 2. Ensure `assets/.htaccess` is configured properly
