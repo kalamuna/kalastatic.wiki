@@ -20,4 +20,4 @@ It can be used in the following ways:
 ```
 
 
-Note that you will probably want to use the limit filter in combination with the safe filter in order that markup gets rendered instead of printed out.
+Note that you will probably want to use the `limit` filter in combination with the `safe` filter in order that markup gets rendered instead of printed out.
