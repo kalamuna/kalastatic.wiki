@@ -34,4 +34,6 @@ _**Kalastatic** is currently experimental. Development is not guaranteed backwar
 
 ## KalaStatic-Inspired Sites
 
+* [kalamuna.com](http://kalamuna.com)
 * [MaisonBK](http://maisonbk.ca)
+* [Pinnacle Engines](http://pinnacle-engines.com)
