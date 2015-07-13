@@ -1,5 +1,5 @@
 General Swig filter documentation is here: http://paularmstrong.github.io/swig/docs/filters/
-
+Swig Helpers: https://github.com/madeofpeople/metalsmith-swig-helpers
 ## Limit
 We implement a custom swig filter that limits output to a certain length. This is useful for teasers and the like. It clips at the last period or space before the limit and appends an ellipsis (…)
 
