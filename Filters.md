@@ -1,7 +1,7 @@
-Swig documentation for filters is here: http://paularmstrong.github.io/swig/docs/filters/
+General Swig filter documentation is here: http://paularmstrong.github.io/swig/docs/filters/
 
 ## Limit
-We have built a custom filter that is able to limit output to a certain length. This is useful for teasers and the like.
+We implement a custom swig filter that limits output to a certain length. This is useful for teasers and the like. It clips at the last period or space before the limit and appends an ellipsis (…)
 
 It can be used in the following ways: 
 ```
@@ -14,10 +14,11 @@ It can be used in the following ways:
     <p>{{contents|limit(200)}}</p>
 ```
 
+Note that you will probably want to use the `limit` filter in combination with the `safe` filter in order that markup gets rendered instead of printed out.
+
 ```
     // Usable with other filters.
     <p>{{contents|safe|limit(100)}}</p>
 ```
 
 
-Note that you will probably want to use the `limit` filter in combination with the `safe` filter in order that markup gets rendered instead of printed out.
