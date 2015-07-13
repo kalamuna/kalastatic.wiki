@@ -4,4 +4,4 @@
 2. Ensure `assets/.htaccess` is configured properly
 3. Check `index.php` to ensure it's delivering `index.html`
 
-**note** you won't see the 404 page on your local at http://localhost:8000/404 with this approach currently
+**note** you won't see the 404 page on your local at http://localhost:8000/404 with this approach currently, as this is running a node server. Another method would need to be concocted. 
