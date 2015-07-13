@@ -18,7 +18,7 @@ This article covers the steps in order to achieve deployment for your KalaStatic
 
 ## Travis Deployment
 
-If configured correctly to use [Travis CI](https://travis-ci.org/), **any commit to master** (including from outside services like Prose.io/Prismic) trigger a build on Travis. Successful builds to MASTER will result in a commit by the [Kala Commit Bot](https://github.com/kalacommitbot) to the upstream hosting target.
+If configured correctly to use [Travis CI](https://travis-ci.org/), **any commit to master** (including from outside services like Prose.io/Prismic) will trigger a build on Travis. Successful builds to MASTER will result in a commit by the [Kala Commit Bot](https://github.com/kalacommitbot) to the upstream hosting target.
 
 Travis also takes care of generating the styleguide resources, CSS generation, and the actual static site in the build directory.
 
