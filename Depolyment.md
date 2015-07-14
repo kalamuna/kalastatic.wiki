@@ -20,8 +20,8 @@ If configured correctly to use [Travis CI](https://travis-ci.org/), **any commit
 
 Travis also takes care of generating the styleguide resources, CSS generation, and the actual static site in the build directory.
 
-Public projects should build to https://travis-ci.org/
-and private builds to https://magnum.travis-ci.com/
+Public projects should build to https://travis-ci.org
+and private builds to https://magnum.travis-ci.com
 
 ### Travis key sharing
 
