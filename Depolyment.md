@@ -1,5 +1,3 @@
-## Deployment
-
 This article covers the steps in order to achieve deployment for your KalaStatic project.
 
 ### Local Deployment
@@ -25,8 +23,6 @@ Travis also takes care of generating the styleguide resources, CSS generation, a
 Public projects should build to https://travis-ci.org/
 and private builds to https://magnum.travis-ci.com/
 
-
-
 ### Travis key sharing
 
 Follow instructions from Travis-CI on using the RSA key from the github user account:
@@ -43,11 +39,9 @@ Most commonly we will be forking the public repo to a private space, but that pr
 1. Configure the repository variables as needed
 2. Head over to https://magnum.travis-ci.com
 3. Find the repository, or add it
-4. Upload the SSH key in Travis
+4. Upload the Private SSH key into Travis
 
 #### Public Repos
-
-
 
 ### Pantheon hosting connection
 
