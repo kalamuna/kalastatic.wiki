@@ -14,6 +14,12 @@ This article covers the steps in order to achieve deployment for your KalaStatic
 4. Test locally by using `npm run deploy`
 5. For [continuous deployment](https://en.wikipedia.org/wiki/Continuous_delivery), go through Travis set up below
 
+## Deployment from Local
+
+KalaStatic uses [`grunt-build-control`](https://github.com/robwierzbowski/grunt-build-control/) to handle multiple deployment targets. Open up `Gruntfile.js`, and scan do where it says `buildcontrol`. To run the given settings configured in `Gruntfile.js` locally, simply run:
+
+    npm run deploy
+
 ## Travis Deployment
 
 If configured correctly to use [Travis CI](https://travis-ci.org/), **any commit to master** (including from outside services like Prose.io/Prismic) will trigger a build on Travis. Successful builds to MASTER will result in a commit by the [Kala Commit Bot](https://github.com/kalacommitbot) to the upstream hosting target.
