@@ -29,7 +29,4 @@ configures variables for metalsmith and its plug-ins
 
 _see http://docs.travis-ci.com/user/environment-variables/#Variables-in-the-.travis.yml for more info_ 
 
-## travis-ci.sh
-Configurations for Travis CI
-- defines the location of the git repo
 
