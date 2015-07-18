@@ -33,8 +33,12 @@ Designers and front-end developers should soar in their expressivity by focusing
   * Livereload
 * Design
   * Produces documented component library
-  * Easy creation of extendable template variations with inheritance 
+  * Easy creation of extendable template variations with inheritance
   * Output production ready styles
+* Convenience Utilities
+  * [cache busting](https://github.com/kalamuna/kalastatic/wiki/Cache-Busting)
+  * deep linking ([url fragments](https://github.com/kalamuna/kalastatic/wiki/Fragment-Identifiers))
+  * character limit [filters](https://github.com/kalamuna/kalastatic/wiki/Filters)
 
 ## KalaStatic-Inspired Sites
 * [kalamuna.com](http://kalamuna.com)
