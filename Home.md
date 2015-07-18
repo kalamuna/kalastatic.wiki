@@ -10,13 +10,14 @@ As such, it serves as a point of convergence between front-end development, back
 
 We have [Drupal](https://www.drupal.org) in mind and are positioning the project to co-exist with Drupal themes – in particular [Kalatheme](https://www.drupal.org/project/kalatheme).
 
-_**Kalastatic** is currently experimental. Development is not guaranteed backwards compatible at this time, and therefore not recommended for a production environment._
+_**Kalastatic** is currently experimental. 
+Development is not guaranteed backwards compatible at this time, and therefore not recommended for a production environment.
 
 
 ## Project Goals
-
-1. Designers and front-end developers should soar in their expressivity by focusing on their craft instead of struggling with poorly documented CMS APIs and configurations.
-1. Provide tangible and responsive assets for clients and agencies to drive design thinking as early as possible in the project lifecycle.
+Designers and front-end developers should soar in their expressivity by focusing on their craft instead of struggling with poorly documented CMS APIs and configurations.
+1. Provide tangible assets for clients and agencies early in the process to drive design thinking while staying nimble.
+1. Demonstrate content and support content strategy in-situ early in the process.   
 1. Provide a litmus test against style regressions during development.
 1. Lower the technological barrier to crafting small sites for agency-style projects
 
@@ -28,12 +29,12 @@ _**Kalastatic** is currently experimental. Development is not guaranteed backwar
 * Development
   * Easy installation, with minimal dependencies
   * Automated download of Bootstrap and other dependencies
-  * built in webserver
-  * livereload
+  * Built in webserver
+  * Livereload
 * Design
-  * documented component library
-  * template variations
-  * reusable partials
+  * Produces documented component library
+  * Easy creation of extendable template variations with inheritance 
+  * Output production ready styles
 
 ## KalaStatic-Inspired Sites
 * [kalamuna.com](http://kalamuna.com)
