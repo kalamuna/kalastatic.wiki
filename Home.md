@@ -24,10 +24,12 @@ _**Kalastatic** is currently experimental. Development is not guaranteed backwar
 ## Features
 
 * [Documentation](https://github.com/kalamuna/kalastatic/wiki/)
-* [Deployments](https://github.com/kalamuna/kalastatic/wiki/Depolyment)
+* [Automated Deployments](https://github.com/kalamuna/kalastatic/wiki/Depolyment)
 * Development
   * Easy installation, with minimal dependencies
   * Automated download of Bootstrap and other dependencies
+  * built in webserver
+  * livereload
 * Design
   * documented component library
   * template variations
