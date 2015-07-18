@@ -16,7 +16,7 @@ _**Kalastatic** is currently experimental. Development is not guaranteed backwar
 ## Project Goals
 
 1. Designers and front-end developers should soar in their expressivity by focusing on their craft instead of struggling with poorly documented CMS APIs and configurations.
-1. Provide tangible assets for clients and agencies to drive design thinking as early as possible in the project lifecycle.
+1. Provide tangible and responsive assets for clients and agencies to drive design thinking as early as possible in the project lifecycle.
 1. Provide a litmus test against style regressions during development.
 1. Lower the technological barrier to crafting small sites for agency-style projects
 
@@ -33,9 +33,9 @@ _**Kalastatic** is currently experimental. Development is not guaranteed backwar
 * Design
   * documented component library
   * template variations
+  * reusable partials
 
 ## KalaStatic-Inspired Sites
-
 * [kalamuna.com](http://kalamuna.com)
 * [MaisonBK](http://maisonbk.ca)
 * [Pinnacle Engines](http://pinnacle-engines.com)
