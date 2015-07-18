@@ -10,7 +10,7 @@ As such, it serves as a point of convergence between front-end development, back
 
 We have [Drupal](https://www.drupal.org) in mind and are positioning the project to co-exist with Drupal themes – in particular [Kalatheme](https://www.drupal.org/project/kalatheme).
 
-_**Kalastatic** is currently experimental. 
+**Kalastatic** is currently experimental. 
 Development is not guaranteed backwards compatible at this time, and therefore not recommended for a production environment.
 
 
