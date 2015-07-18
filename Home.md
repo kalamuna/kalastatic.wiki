@@ -32,7 +32,7 @@ Development is not guaranteed backwards compatible at this time, and therefore n
   * Automated download of Bootstrap and other dependencies
   * Built in webserver
   * Livereload - saving files reloads the browser
-  * [Remote device access]([https://github.com/kalamuna/kalastatic/wiki/Testing-via-other-devices) - load your local on a mobile device!
+  * [Remote device access](https://github.com/kalamuna/kalastatic/wiki/Testing-via-other-devices) - load your local on a mobile device!
 * Design
   * Produces documented component library
   * Easy creation of extendable template variations with inheritance
