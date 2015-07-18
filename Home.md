@@ -40,6 +40,8 @@ Development is not guaranteed backwards compatible at this time, and therefore n
   * [cache busting](https://github.com/kalamuna/kalastatic/wiki/Cache-Busting)
   * deep linking ([url fragments](https://github.com/kalamuna/kalastatic/wiki/Fragment-Identifiers))
   * character limit [filters](https://github.com/kalamuna/kalastatic/wiki/Filters)
+  * splits CSS files for IE compatibility
+
 
 ## KalaStatic-Inspired Sites
 * [kalamuna.com](http://kalamuna.com)
