@@ -18,7 +18,7 @@ This article covers the steps in order to achieve deployment for your KalaStatic
 
 KalaStatic uses [`grunt-build-control`](https://github.com/robwierzbowski/grunt-build-control/) to handle multiple deployment targets. 
 
-To configure, open up `Gruntfile.js`, and review the settings in the `buildcontrol` section. To run the given settings configured in `Gruntfile.js` locally, simply run:
+To configure, open up `Gruntfile.js`, and review the settings in the `buildcontrol` section. To build the project locally according to your configurations, run:
 
     npm run deploy
 
