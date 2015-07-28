@@ -26,7 +26,7 @@ To configure, open up `Gruntfile.js`, and review the settings in the `buildcontr
 
 If configured correctly to use [Travis CI](https://travis-ci.org/), **any commit to master** (including from outside services like Prose.io/Prismic) will trigger a build on Travis. Successful builds to MASTER will result in a commit by the [Kala Commit Bot](https://github.com/kalacommitbot) to the upstream hosting target.
 
-Travis also takes care of generating the styleguide resources, CSS generation, and the actual static site in the build directory.
+Travis also takes care of generating the styleguide resources, CSS generation, and the actual static site in the ``build`` directory.
 
 Public projects should build to https://travis-ci.org
 and private builds to https://magnum.travis-ci.com
