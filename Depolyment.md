@@ -10,12 +10,13 @@ To deploy the project locally according to current configurations, run:
 
 #### Configuration
 
-1. `"deploy"` in `package.json` represents your deployment git repository
-2. `"branch"` represents the default branch to deploy to
-3. Check to see if [`grunt-build-control`](https://github.com/robwierzbowski/grunt-build-control) is installed in `package.json`
-4. Open up `Gruntfile.js`, and configure the [`buildcontrol` task](https://github.com/robwierzbowski/grunt-build-control#buildcontrol-task) to suite your needs
-5. Test locally by using `npm run deploy`
-6. For [continuous deployment](https://en.wikipedia.org/wiki/Continuous_delivery), go through Travis set up below
+1. Open up your `package.json` file
+1. Configure `"deploy"` to represent your deployment git repository. This could be your Pantheon remote.
+1. Configure `"branch"` to represent the default branch to deploy to. `master`, for example.
+1. Ensure [`grunt-build-control`](https://github.com/robwierzbowski/grunt-build-control) is installed
+1. Open up `Gruntfile.js`, and configure the [`buildcontrol` task](https://github.com/robwierzbowski/grunt-build-control#buildcontrol-task) to suite your needs
+1. Test locally by using `npm run deploy`
+1. For [continuous deployment](https://en.wikipedia.org/wiki/Continuous_delivery), go through Travis set up below
 
 ## Travis Deployment
 
