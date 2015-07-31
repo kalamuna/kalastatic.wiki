@@ -4,23 +4,18 @@ This article covers the steps in order to achieve deployment for your KalaStatic
 
 #### Usage
 
+To deploy the project locally according to current configurations, run:
+
 `npm run deploy`
 
-#### Setup
+#### Configuration
 
-1. Ensure the `"deploy"` script is set up in `package.json`
-2. Check to see if [`grunt-build-control`](https://github.com/robwierzbowski/grunt-build-control) is installed in `package.json`
-3. Configure the deployment targets in the [`buildcontrol` task](https://github.com/robwierzbowski/grunt-build-control#buildcontrol-task) in `Gruntfile.js`
-4. Test locally by using `npm run deploy`
-5. For [continuous deployment](https://en.wikipedia.org/wiki/Continuous_delivery), go through Travis set up below
-
-## Deployment from Local
-
-KalaStatic uses [`grunt-build-control`](https://github.com/robwierzbowski/grunt-build-control/) to handle multiple deployment targets. 
-
-To configure, open up `Gruntfile.js`, and review the settings in the `buildcontrol` section. To build the project locally according to your configurations, run:
-
-    npm run deploy
+1. `"deploy"` in `package.json` represents your deployment git repository
+2. `"branch"` represents the default branch to deploy to
+3. Check to see if [`grunt-build-control`](https://github.com/robwierzbowski/grunt-build-control) is installed in `package.json`
+4. Open up `Gruntfile.js`, and configure the [`buildcontrol` task](https://github.com/robwierzbowski/grunt-build-control#buildcontrol-task) to suite your needs
+5. Test locally by using `npm run deploy`
+6. For [continuous deployment](https://en.wikipedia.org/wiki/Continuous_delivery), go through Travis set up below
 
 ## Travis Deployment
 
