@@ -1,3 +1,7 @@
+## This article is deprecated, we've switched to browserify.
+
+
+
 We currently use the following pattern on many pages, specially for reusable code:
 
 ### Module pattern
