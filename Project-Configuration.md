@@ -39,14 +39,14 @@ The [Metalsmith Env](https://github.com/kalamuna/metalsmith-env) plugin is in pl
 1. Define them in either a build script like the following:
   ```
   export NODE_ENV=production
-  export SOMETHINGELSE=somethingelse
+  export BASEURL="/kalastaticbase"
   ```
 1. ... Or as part of the execution of running the program:
   ```
-  NODE_ENV=production SOMETHINGELSE=somethingelse npm test
+  NODE_ENV=production BASEURL="/kalastaticbase" npm test
   ```
 
-1. See [metalsmith-env usage documentation](https://github.com/kalamuna/metalsmith-env#usage) for more information on its application in the template.
+1. See [metalsmith-env usage documentation](https://github.com/kalamuna/metalsmith-env#usage) for more information on its application in the template. The `BASEURL` example would become a `BASEURL` variable in the template.
 
 1. Define any additional environmental variables in `package.json`. For example:
   ``` json
