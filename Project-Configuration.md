@@ -30,3 +30,30 @@ configures variables for metalsmith and its plug-ins
 _see http://docs.travis-ci.com/user/environment-variables/#Variables-in-the-.travis.yml for more info_ 
 
 
+## Environmental Variables
+
+The [Metalsmith Env](https://github.com/kalamuna/metalsmith-env) plugin is in place, which will register all environmental variables in the template itself.
+
+### Usage
+
+1. Define them in either a build script like the following:
+  ```
+  export NODE_ENV=production
+  export SOMETHINGELSE=somethingelse
+  ```
+1. ... Or as part of the execution of running the program:
+  ```
+  NODE_ENV=production SOMETHINGELSE=somethingelse npm test
+  ```
+
+1. See [metalsmith-env usage documentation](https://github.com/kalamuna/metalsmith-env#usage) for more information on its application in the template.
+
+1. Define any additional environmental variables in `package.json`. For example:
+  ``` json
+  "config": {
+    "kstatic": {
+      "drupalRemote": "/"
+    }
+  }
+  ```
+  Will become available as `npm_package_config_kstatic_drupalRemote`.
