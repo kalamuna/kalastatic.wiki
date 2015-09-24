@@ -37,6 +37,7 @@ The [Metalsmith Env](https://github.com/kalamuna/metalsmith-env) plugin is in pl
 ### Usage
 
 1. Define them in either a build script like the following:
+
   ```
   export NODE_ENV=production
   export BASEURL="/kalastaticbase"
