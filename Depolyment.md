@@ -51,7 +51,7 @@ In order for Travis to deploy, it will have to have the correct keys.
 1. For private repositories:
   1. Head over to https://magnum.travis-ci.com
   1. Configure the repository
-  1. Add the SSH key that you would like publishing the commits. For KalaCommitBot's SSH key, contact @RobLoach or @Andrew_Mallis
+  1. Add the SSH key that you would like publishing the commits. For KalaCommitBot's SSH key, contact @RobLoach or @Pirog
   1. See Pantheon Hosting Connection below
 1. For public repositories:
   1. This requires encrypting the SSH key into `.travis.yml` using the Travis CLI
