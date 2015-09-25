@@ -2,13 +2,13 @@ This article covers the steps in order to achieve deployment for your KalaStatic
 
 ## Local Deployment
 
-#### Usage
+### Usage
 
 To deploy the project locally according to current configurations, run:
 
 `npm run deploy`
 
-#### Configuration
+### Configuration
 
 1. Open up your `package.json` file
 1. Configure `"deploy"` to represent your deployment git repository. This could be your Pantheon remote.
@@ -18,38 +18,45 @@ To deploy the project locally according to current configurations, run:
 1. Test locally by using `npm run deploy`
 1. For [continuous deployment](https://en.wikipedia.org/wiki/Continuous_delivery), go through Travis set up below
 
-## Travis Deployment
+## Automated Deployment
 
-If configured correctly to use [Travis CI](https://travis-ci.org/), **any commit to master** (including from outside services like Prose.io/Prismic) will trigger a build on Travis. Successful builds to MASTER will result in a commit by the [Kala Commit Bot](https://github.com/kalacommitbot) to the upstream hosting target.
+### Set up
 
-Travis also takes care of generating the styleguide resources, CSS generation, and the actual static site in the ``build`` directory.
+1. Visit [Travis-CI.com](https://travis-ci.com/), or [Magnum Travis](https://magnum.travis-ci.com) for private repositories
+1. Sign in with your GitHub account
+1. Click the `+` sign to add a new repository
+1. Sync the available repositories if needed
+1. Ensure you're at the correct organization on the left
+1. Enable the repository that you are looking to set up
+1. In the source, ensure `.travis.yml` calls `npm run deploy` in `after_success`:
+``` yaml
+after_success:
+# Automatically accept the host key authentication
+- echo -e "Host *\n\tStrictHostKeyChecking no\n" >> ~/.ssh/config
+# Set up git to know the user name
+- git config --global user.name $GIT_NAME
+- git config --global user.email $GIT_EMAIL
+# Deploy if it's a Pull Request or a commit to master.
+- if [[ $TRAVIS_PULL_REQUEST != 'false' || $TRAVIS_BRANCH == "master" ]] && [ $TRAVIS_REPO_SLUG == $GH_REPO ]; then npm run deploy; fi
+```
 
-Public projects should build to https://travis-ci.org
-and private builds to https://magnum.travis-ci.com
+Now any commit to master (including from outside services like Prose.io/Prismic) will trigger a build on Travis. Successful builds to MASTER will result in a commit by the [Kala Commit Bot](https://github.com/kalacommitbot) to the upstream hosting target. Proceed to key sharing.
 
-### Travis key sharing
+### Key Sharing
 
-Follow instructions from Travis-CI on using the RSA key from the github user account:
-- http://docs.travis-ci.com/user/travis-pro
+In order for Travis to deploy, it will have to have the correct keys.
 
-Travis works differently for public and private repos. 
+1. Follow instructions from Travis-CI on using the RSA key from the github user account:
+  * http://docs.travis-ci.com/user/travis-pro
+1. For private repositories:
+  1. Head over to https://magnum.travis-ci.com
+  1. Configure the repository
+  1. Add the SSH key that you would like publishing the commits
+  1. See Pantheon Hosting Connection below
+1. For public repositories:
+  1. This requires encrypting the SSH key into `.travis.yml` using the Travis CLI
 
-We'll need to deal with this and document it here.
-
-Most commonly we will be forking the public repo to a private space, but that private repo may become public at some time, or may start out public too.
-
-#### Private Repos
-
-1. Configure the repository variables as needed
-2. Head over to https://magnum.travis-ci.com
-3. Find the repository, or add it
-4. Upload the Private SSH key into Travis
-
-#### Public Repos
-
-TODO
-
-### Pantheon hosting connection
+### Pantheon Hosting Connection
 
 Travis/Pantheon integration requires an RSA key that at least has read access to your GitHub repo and write access to Pantheon's git repo. On the Pantheon side, you will need to add the kalacommitbot user to the team on the upstream target
 
