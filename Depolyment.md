@@ -1,6 +1,6 @@
 This article covers the steps in order to achieve deployment for your KalaStatic project.
 
-### Local Deployment
+## Local Deployment
 
 #### Usage
 
