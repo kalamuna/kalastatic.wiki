@@ -4,7 +4,7 @@ This article covers the steps in order to achieve deployment for your KalaStatic
 
 ### Usage
 
-To deploy the project – either locally or to a configured upstream target, run:
+To deploy the project to a configured upstream target, run:
 
 `npm run deploy`
 
