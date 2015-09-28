@@ -17,6 +17,10 @@ To deploy the project to a configured upstream target, run:
 1. Test locally by using `npm run deploy`
 1. For [continuous deployment](https://en.wikipedia.org/wiki/Continuous_delivery), go through Travis set up below
 
+#### deploying to github-pages
+1.
+1.
+
 #### troubleshooting
 1. Ensure [`grunt-build-control`](https://github.com/robwierzbowski/grunt-build-control) is installed
 
