@@ -62,7 +62,7 @@ In order for Travis to deploy, it will have to have the correct keys.
 1. For public repositories:
   1. This requires encrypting the SSH key into `.travis.yml` using the Travis CLI
 
-### Pantheon Hosting Connection
+#### Pantheon Hosting Connection
 
 Travis/Pantheon integration requires an RSA key that at least has read access to your GitHub repo and write access to Pantheon's git repo. On the Pantheon side, you will need to add the kalacommitbot user to the team on the upstream target
 
