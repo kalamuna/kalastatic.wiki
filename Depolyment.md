@@ -1,6 +1,6 @@
 This article covers the steps in order to achieve deployment for your KalaStatic project.
 
-## Local Deployment
+## Manual Deployment
 
 ### Usage
 
@@ -21,9 +21,12 @@ To deploy the project locally according to current configurations, run:
 1. Ensure [`grunt-build-control`](https://github.com/robwierzbowski/grunt-build-control) is installed
 
 
+
 ## Automated Deployment
 
-### Set up
+### Usage
+
+### Configuration
 
 1. Visit [Travis-CI.com](https://travis-ci.com/), or [Magnum Travis](https://magnum.travis-ci.com) for private repositories
 1. Sign in with your GitHub account
@@ -45,7 +48,7 @@ after_success:
 
 Now any commit to master (including from outside services like Prose.io/Prismic) will trigger a build on Travis. Successful builds to MASTER will result in a commit by the [Kala Commit Bot](https://github.com/kalacommitbot) to the upstream hosting target. Proceed to key sharing.
 
-### Key Sharing
+#### Key Sharing
 
 In order for Travis to deploy, it will have to have the correct keys.
 
