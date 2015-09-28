@@ -50,7 +50,7 @@ Now any commit to master (including from outside services like Prose.io/Prismic)
 
 #### Key Sharing
 
-In order for Travis to deploy, it will have to have the correct keys.
+In order for Travis to deploy, it will have to have the correct keys. Key sharing will be rather different for public and private github repositories.
 
 1. Follow instructions from Travis-CI on using the RSA key from the github user account:
   * http://docs.travis-ci.com/user/travis-pro
