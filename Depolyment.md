@@ -67,7 +67,17 @@ In order for Travis to deploy, it will have to have the correct keys. Key sharin
   1. Add the SSH key that you would like publishing the commits. For KalaCommitBot's SSH key, contact @RobLoach or @Pirog
   1. See Pantheon Hosting Connection below
 1. For public repositories:
-  1. This requires encrypting the SSH key into `.travis.yml` using the Travis CLI
+  1. Install the [Travis CLI](https://github.com/travis-ci/travis.rb#readme)
+    ```
+    gem install travis
+    ```
+  1. Retrieve the private SSH key to use for deployment to `deploy_key`. Get this from @RobLoach or @Pirog for kalacommitbot
+  1. Run `travis encrypt-file deploy_key --add` to add the encrypted key settings to `.travis.yml`
+  1. Delete `deploy_key` and make sure it does not get committed to the repository
+  1. Read through `.travis.yml` and make sure it is now modified with the encrypted openssl command
+  1. Modify the `-out` parameter to become `~/.ssh/id_rsa`
+  1. Ensure `- chmod 600 ~/.ssh/id_rsa` is in `.travis.yml` so that it the correct permissions on Travis
+  1. Now Travis should have the correct key to deploy. Test this by committing to the repository, and watching Travis logs.
 
 #### Pantheon Hosting Connection
 
