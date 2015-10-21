@@ -4,7 +4,7 @@ Privileged users can utilize the Kalatheme Pantheon testbed for contributing and
 * Switch to `kalastatic` branch
 * Navigate to sites/all/themes/kt_sub
 * Delete Kalastatic
-* Checkout Kalastatic repo in this location (https://github.com/drupalprojects/kalastatic.git)
+* Checkout Kalastatic repo in this location (https://github.com/kalamuna/kalastatic.git)
 * Profit
 
 After doing this, any changes that you make inside Kalastatic will be available to be committed to both the testbed repo and Kalastatic repo.
