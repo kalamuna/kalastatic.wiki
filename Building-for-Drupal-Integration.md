@@ -8,3 +8,15 @@ Form elements are particularly painful to change the markup/get classes on in Dr
 Try to avoid using fixed heights and widths for your layout without thinking about the dynamic nature of the content inside.  
 
 The markup that Drupal generates is usually far more verbose than desired by most front end enthusiasts but often pragmatism needs to rule often when it comes to these things because taming Drupal’s markup can be difficult. 
+
+
+**Steps for Drupal Integration (in progress)
+- Copy Kalastatic inside your theme
+- Set the kalastatic base path in package.json to point to the build folder inside of Kalastatic e.g.
+```
+  "config": {
+    "kstatic": {
+      "base": "/sites/all/themes/kt_sub/kalastatic/build/",
+    },
+```
+- In the terminal, navigate to kalastatic folder and run `npm start`
