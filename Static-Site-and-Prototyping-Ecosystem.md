@@ -24,7 +24,7 @@
 ## Pattern Lab
 
 **sponsors:** Brad Frost, Dave Olsen | 
-**project page:** http://patternlab.io | [code (php)](https://github.com/pattern-lab/patternlab-php) [code (node)](https://github.com/pattern-lab/patternlab-node) | [docs](http://patternlab.io/docs/index.html) | [demo](http://demo.patternlab.io/)
+**project page:** http://patternlab.io | code: [php](https://github.com/pattern-lab/patternlab-php) [node](https://github.com/pattern-lab/patternlab-node) | [docs](http://patternlab.io/docs/index.html) | [demo](http://demo.patternlab.io/)
 
 **description:** Pattern Lab is a blueprint to provide a styleguide and for protoyping using atomic design principals. It is fairly opinionated in its use of JSON & Mustache. Maintaining content is a bit rough, and it doesn't generate production ready code. Has been intergrated with Drupal via [some work at Phase 2](https://www.phase2technology.com/blog/your-frontend-methodology-is-all-of-them-atomic-design-patternlab/). 
 
@@ -33,6 +33,16 @@
 - [cli](http://patternlab.io/docs/command-line.html) to generate, watch
 - Drupal integration via [pattern-lab-starter](https://github.com/phase2/pattern-lab-starter) or [yeoman generator](https://github.com/phase2/generator-pattern-lab-starter)
 
+# Styleguides
+
+http://styleguides.io & http://styleguides.io/examples.html
 
 ## Style Guide Boilerplate
 [code](https://github.com/bjankord/Style-Guide-Boilerplate)
+
+**description:** A starting point for crafting living style guides. Runs with PHP's built-in webserver
+
+## Living Styleguide
+[code](https://github.com/livingstyleguide/livingstyleguide) | [demo](http://brettjankord.com/projects/style-guide-boilerplate/)
+
+**description**: Easily create living style guides/front-end style guides/pattern libraries by adding Markdown documentation to your Sass project. Ruby gem with rails integration. Stand-alone solution
