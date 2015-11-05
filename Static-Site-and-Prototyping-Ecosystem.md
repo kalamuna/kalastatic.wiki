@@ -18,6 +18,23 @@
 - [more](http://roots.cx/extensions)
 
 
+## Hugo
+
+**sponsor**: Steve Francia | [project page](https://gohugo.io/) | [code](https://github.com/spf13/hugo)
+
+**description:** Hugo is a static site generator written in Go. It is optimized for speed. Hugo relies on Markdown files with front matter for meta data. You can run Hugo from any directory. It is distributed as a binary, but can also be installed via homebrew. Good if a site has a TON of content.
+
+### Features
+- taxonomies
+- [shortcodes](https://gohugo.io/extras/shortcodes/) to augment markdown with tokens
+- [pagination](https://gohugo.io/extras/pagination/)
+- menus in yaml
+- lots of templates
+- themes
+- [CLI](https://gohugo.io/commands/) to convert contents to json, yaml, run reports on content
+
+***
+
 # Prototyping Frameworks
 
 
