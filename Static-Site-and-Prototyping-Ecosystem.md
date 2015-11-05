@@ -1,4 +1,5 @@
 # Static Site generators
+https://staticsitegenerators.net & https://www.staticgen.com
 
 ## Roots
 **sponsor:** [Carrot Collective](http://carrot.is) | [project page](http://roots.cx) | [docs](http://roots.cx/docs) 
