@@ -1,9 +1,7 @@
 # Static Site generators
 
 ## Roots
-**sponsor:** http://carrot.is
-**project page:** http://roots.cx
-**docs:** http://roots.cx/docs
+**sponsor:** [Carrot Collective](http://carrot.is) | [project page](http://roots.cx) | [docs](http://roots.cx/docs) 
 
 **description:** Roots is a node-based static site compiler for SM-M sites used for agency type work. It takes a framework approach whose parts can be changed out, configured, extended. It can create blogs, integrate with APIs, and dynamic content and more.
 
@@ -18,3 +16,23 @@
 - [contentful](https://github.com/carrot/roots-contentful) integration to pull json into the site
 - [Wordpress integration](https://github.com/carrot/roots-wordpress) via the [jetpack plug-in](https://wordpress.org/plugins/jetpack/)
 - [more](http://roots.cx/extensions)
+
+
+# Prototyping Frameworks
+
+
+## Pattern Lab
+
+**sponsors:** Brad Frost, Dave Olsen | 
+**project page:** http://patternlab.io | [code (php)](https://github.com/pattern-lab/patternlab-php) [code (node)](https://github.com/pattern-lab/patternlab-node) | [docs](http://patternlab.io/docs/index.html) | [demo](http://demo.patternlab.io/)
+
+**description:** Pattern Lab is a blueprint to provide a styleguide and for protoyping using atomic design principals. It is fairly opinionated in its use of JSON & Mustache. Maintaining content is a bit rough, and it doesn't generate production ready code. Has been intergrated with Drupal via [some work at Phase 2](https://www.phase2technology.com/blog/your-frontend-methodology-is-all-of-them-atomic-design-patternlab/). 
+
+### Features
+- in-browser responsive previews
+- [cli](http://patternlab.io/docs/command-line.html) to generate, watch
+- Drupal integration via [pattern-lab-starter](https://github.com/phase2/pattern-lab-starter) or [yeoman generator](https://github.com/phase2/generator-pattern-lab-starter)
+
+
+## Style Guide Boilerplate
+[code](https://github.com/bjankord/Style-Guide-Boilerplate)
