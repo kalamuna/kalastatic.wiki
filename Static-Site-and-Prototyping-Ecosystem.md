@@ -1,13 +1,13 @@
 # Static Site generators
 
 ## Roots
-*sponsor:* http://carrot.is
-*project page:* http://roots.cx
-*docs:* http://roots.cx/docs
+**sponsor:** http://carrot.is
+**project page:** http://roots.cx
+**docs:** http://roots.cx/docs
 
-*description:* Roots is a node-based static site compiler for SM-M sites used for agency type work. It takes a framework approach whose parts can be changed out, configured, extended. It can create blogs, integrate with APIs, and dynamic content and more.
+**description:** Roots is a node-based static site compiler for SM-M sites used for agency type work. It takes a framework approach whose parts can be changed out, configured, extended. It can create blogs, integrate with APIs, and dynamic content and more.
 
-*example sites:* http://roots.cx/articles/built-with-roots
+**example sites:** http://roots.cx/articles/built-with-roots
 
 ### Features
 - [CLI](http://roots.cx/docs/cli) to init, build, add templates, and deploy
