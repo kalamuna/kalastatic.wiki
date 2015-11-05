@@ -64,3 +64,8 @@ http://styleguides.io & http://styleguides.io/examples.html
 [code](https://github.com/livingstyleguide/livingstyleguide) | [demo](http://brettjankord.com/projects/style-guide-boilerplate/)
 
 **description**: Easily create living style guides/front-end style guides/pattern libraries by adding Markdown documentation to your Sass project. Ruby gem with rails integration. Stand-alone solution
+
+# Web Components
+
+## Polymer
+[project page](https://www.polymer-project.org/1.0/) | [code](https://github.com/polymer) | [docs](https://www.polymer-project.org/1.0/docs/start/getting-the-code.html)
