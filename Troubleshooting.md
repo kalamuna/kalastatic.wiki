@@ -19,7 +19,7 @@ Sometimes older node modules and various local changes can cause issues. Clearin
 
 
 
-## Fool OS X to use build tools
+## 3. Fool OS X to use build tools
 
 If you are using the X-Code command-line tools on OS X (and not the full 6GB XCode)
 
