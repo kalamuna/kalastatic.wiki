@@ -1,8 +1,8 @@
-Here are a few things you can do to troubleshoot KalaStatic.
+Here are a few things you can do to troubleshoot Kalastatic.
 
 ## 1. Check Dependencies
 
-KalaStatic requires [node](http://nodejs.org/) >=0.12:
+Kalastatic requires [node](http://nodejs.org/) >=0.12:
 
     node --version
     npm --version
@@ -16,3 +16,23 @@ Sometimes older node modules and various local changes can cause issues. Clearin
     rm -rf node_modules
     rm -rf ~/.npm
     npm install
+
+
+
+## Fool OS X to use build tools
+
+If you are using the X-Code command-line tools on OS X (and not the full 6GB XCode)
+
+``$ npm install``
+
+may result in the following error:
+
+````
+xcode-select: error: tool 'xcodebuild' requires Xcode, but active developer directory '/Library/Developer/CommandLineTools' is a command line tools instance
+````
+
+you can either install XCode, or fool ``node-gyp`` into running with a symlink
+
+``$ ln -s /usr/bin/true /usr/local/bin/xcodebuild``
+
+then, delete node_modules and npm install again
