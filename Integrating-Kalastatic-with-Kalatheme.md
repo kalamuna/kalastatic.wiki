@@ -1,4 +1,4 @@
-This documents creating a Drupal 7 installation that binds Kalatheme](https://www.drupal.org/project/kalatheme) with Kalastatic.
+This documents creating a Drupal 7 installation that binds [Kalatheme](https://www.drupal.org/project/kalatheme) with Kalastatic.
 
 1. Install [Kalatheme](https://www.drupal.org/project/kalatheme)
 
