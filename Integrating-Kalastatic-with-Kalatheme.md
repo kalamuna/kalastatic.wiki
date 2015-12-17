@@ -4,7 +4,7 @@ This documents creating a Drupal 7 installation that binds [Kalatheme](https://w
 
 2. Create a new folder for your Kalathem subtheme, something like `sites/all/themes/mysubtheme`. See [Using Kalatheme and Best Practices](https://github.com/drupalprojects/kalatheme/wiki/Using-Kalatheme-and-Best-Practices) for more info.
 
-3. Extract [Kalastatic](https://github.com/kalamuna/kalastatic) to a sub-folder `sites/all/themes/mysubtheme/mysubtheme`
+3. We recommend extracting [Kalastatic](https://github.com/kalamuna/kalastatic) within your subtheme `sites/all/themes/mysubtheme/kalastatic`, although the [Drupal Kalastatic module](https://github.com/kalamuna/kalastatic_dot_module) will let you define another location.
 
 4. Create a `sites/all/themes/mysubtheme/mysubtheme.info` file with the following contents:
   ```
