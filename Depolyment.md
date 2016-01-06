@@ -21,9 +21,9 @@ To deploy the project to a configured upstream target, run:
 1. In `package.json`...
   1. Update the `config:repo` variable to be the GitHub repository
   1. Update the `config:branch` variable to be `gh-pages`
+1. DOCUMENT BASEURL HERE
 1. Run `npm run deploy`
 1. Check `http://myorganization.github.io/myrepo` to see your site
-
 #### troubleshooting
 1. Ensure [`grunt-build-control`](https://github.com/robwierzbowski/grunt-build-control) is installed
 
