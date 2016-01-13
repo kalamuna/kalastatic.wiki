@@ -25,4 +25,4 @@ If a user navigates from the local URL, the external URL follows suit!
 
 To access the prototype from outside your local network, one needs to set up port forwarding on the router.
 
-The UI urls, allows for some basic configuration.
+The UI urls provide configuration options for browsersyc.
