@@ -26,3 +26,5 @@ To upgrade Kalastatic once it has been [integrated with Kalatheme](https://githu
   git commit -m "Update Kalastatic to latest version"
   git push origin upkstat
   ```
+
+8. Issue a pull request, or merge this work into your branch, as your workflow dictates
