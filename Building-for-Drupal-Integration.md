@@ -21,5 +21,11 @@ The markup that Drupal generates is usually far more verbose than desired by mos
 ```
 - In the terminal, navigate to kalastatic folder and run `npm start`
 
-###Javascript
-Kalastatic can be set up to ingest Javascript from Drupal in order that we have parity between spaces. It's a good idea—once Kalastatic is living inside of Drupal—for all scripts be added by the theme (via .info file or drupal_add_js()) and it will then get pulled into the prototype/style guide automagically. 
+###Scripts and Styles
+Kalastatic can be set up to ingest CSS and Javascript from Drupal in order that we have parity between spaces. 
+
+####CSS
+The Drupal theme can just reference the CSS file built by Kalastatic in order to bring in all the styles. In some cases it may be desirable for the theme to have more control. In this case the theme can provide it's own Sass compilation and reference individual components from within Kalastatic's src folder as they are required.
+
+####Javascript
+It's a good idea—once Kalastatic is living inside of Drupal—for all scripts be added by the theme (via .info file or drupal_add_js()) and it will then get pulled into the prototype/style guide automagically. 
