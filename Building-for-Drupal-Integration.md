@@ -21,5 +21,5 @@ The markup that Drupal generates is usually far more verbose than desired by mos
 ```
 - In the terminal, navigate to kalastatic folder and run `npm start`
 
-##Javascript
+###Javascript
 Kalastatic can be set up to ingest Javascript from Drupal in order that we have parity between spaces. It's a good idea—once Kalastatic is living inside of Drupal—for all scripts be added by the theme (via .info file or drupal_add_js()) and it will then get pulled into the prototype/style guide automagically. 
