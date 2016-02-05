@@ -12,13 +12,12 @@ The markup that Drupal generates is usually far more verbose than desired by mos
 
 ## Steps for Drupal Integration (in progress)
 - Copy Kalastatic inside your theme
-- Set the kalastatic base path in package.json to point to the build folder inside of Kalastatic e.g.
-```
-  "config": {
-    "kstatic": {
-      "base": "/sites/all/themes/kt_sub/kalastatic/build/",
-    },
-```
+- Configure `.travis.yml`'s `basePath` variable to where KalaStatic would live in its Drupal context
+  ```
+  env:
+    global:
+    - basePath: /sites/all/themes/mytheme/kalastatic/build/
+  ```
 - In the terminal, navigate to kalastatic folder and run `npm start`
 
 ###Scripts and Styles
