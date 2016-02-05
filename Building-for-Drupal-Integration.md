@@ -28,4 +28,8 @@ Kalastatic can be set up to ingest CSS and Javascript from Drupal in order that 
 The Drupal theme can just reference the CSS file built by Kalastatic in order to bring in all the styles. In some cases it may be desirable for the theme to have more control. In this case the theme can provide it's own Sass compilation and reference individual components from within Kalastatic's src folder as they are required.
 
 ####Javascript
-It's a good idea—once Kalastatic is living inside of Drupal—for all scripts be added by the theme (via .info file or drupal_add_js()) and it will then get pulled into the prototype/style guide automagically. 
+It's a good idea—once Kalastatic is living inside of Drupal—for all scripts be added by the theme (via .info file or drupal_add_js()) and it will then get pulled into the prototype/style guide automagically. For example:
+
+```
+scripts[] = kalastatic/assets/vendor/bootstrap-sass-twbs/assets/javascripts/bootstrap.min.js
+```
