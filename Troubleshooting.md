@@ -2,7 +2,7 @@ Here are a few things you can do to troubleshoot Kalastatic.
 
 ## 1. Check Dependencies
 
-Kalastatic requires [node](http://nodejs.org/) >=0.12:
+Kalastatic requires [node](http://nodejs.org/) the version in the [README](https://github.com/kalamuna/kalastatic/blob/master/README.md)
 
     node --version
     npm --version
