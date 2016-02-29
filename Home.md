@@ -33,6 +33,7 @@ Development is not guaranteed backwards compatible at this time, and therefore n
   * Built in webserver
   * Livereload - saving files reloads the browser
   * [Remote device access](https://github.com/kalamuna/kalastatic/wiki/Testing-via-other-devices) - load your local on a mobile device!
+  * The sytles produced by the prototype are immediately ingestible by the final site, no need for handoff and cross-maintenance.
 * Design
   * Produces documented component library
   * Easy creation of extendable template variations with inheritance
