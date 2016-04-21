@@ -49,3 +49,6 @@ Development is not guaranteed backwards compatible at this time, and therefore n
 * [kalamuna.com](http://kalamuna.com)
 * [MaisonBK](http://maisonbk.ca)
 * [Pinnacle Engines](http://pinnacle-engines.com)
+* EECS
+* DENT
+* PROG
