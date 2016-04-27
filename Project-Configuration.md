@@ -13,6 +13,22 @@ In the code base, per-subsystem configurations occur. A longer term automation s
 -- defines metalsmith plug-ins
 - defines scripts executed via npm like _build_, _test_, and _styleguide
 
+## `pa11y.json`
+Configures how accessibility checks will be done through [pa11y](http://pa11y.org). In addition to [the standard configuration](https://github.com/springernature/pa11y#configuration), there is also:
+
+### `pages`
+An array of pages that will be scanned for accessibility when building.
+
+### Example
+``` json
+{
+  "standard": "WCAG2AA",
+  "pages": [
+    "index.html"
+  ]
+}
+```
+
 ## bower.json
 manages front-end dependencies
 
