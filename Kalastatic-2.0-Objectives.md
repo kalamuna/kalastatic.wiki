@@ -8,4 +8,5 @@
   - Upgrading KalaStatic and components
 - Prototype
   - How do we show different Layouts?
-  - 
+  - How do we know where to find parts of the Prototype?
+  - Bring into the Styleguide?
