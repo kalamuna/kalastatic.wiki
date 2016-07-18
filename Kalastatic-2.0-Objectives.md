@@ -1,0 +1,11 @@
+- Styleguide
+  - Pretty, give good instructions on how to use the components
+  - Context - How do we represent full-width slideshows?
+- Modularity - Component re-use across projects
+  - Using the same Tout component across different projects
+- Use the same code for both the Prototype and Drupal
+- Maintainability
+  - Upgrading KalaStatic and components
+- Prototype
+  - How do we show different Layouts?
+  - 
