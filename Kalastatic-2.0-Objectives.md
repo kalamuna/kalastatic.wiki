@@ -4,7 +4,7 @@
 - Modularity - Component re-use across projects
   - Using the same Tout component across different projects
 - Template Sharing
-  - Use the same code for both the Prototype and Drupal
+  - Use the same components and templates for both the Prototype and Drupal
 - Maintainability
   - Upgrading KalaStatic and components
 - Prototype
