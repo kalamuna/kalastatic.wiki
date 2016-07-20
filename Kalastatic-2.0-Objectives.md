@@ -7,6 +7,7 @@
   - Use the same components and templates for both the Prototype and Drupal
 - Maintainability
   - Upgrading KalaStatic and components
+  - Rapidly boilerplating components/sites
 - Prototype
   - How do we show different Layouts?
   - How do we know where to find parts of the Prototype?
