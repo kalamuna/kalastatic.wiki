@@ -3,7 +3,8 @@
   - Context - How do we represent full-width slideshows?
 - Modularity - Component re-use across projects
   - Using the same Tout component across different projects
-- Use the same code for both the Prototype and Drupal
+- Template Sharing
+  - Use the same code for both the Prototype and Drupal
 - Maintainability
   - Upgrading KalaStatic and components
 - Prototype
