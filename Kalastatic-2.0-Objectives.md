@@ -3,6 +3,7 @@
   - Context - How do we represent full-width slideshows?
 - Modularity - Component re-use across projects
   - Using the same Tout component across different projects
+  - Framework agnostic
 - Template Sharing
   - Use the same components and templates for both the Prototype and Drupal
 - Maintainability
