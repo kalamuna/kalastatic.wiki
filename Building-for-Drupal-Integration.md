@@ -32,3 +32,21 @@ It's a good idea—once Kalastatic is living inside of Drupal—for all scripts 
 ```
 scripts[] = kalastatic/assets/vendor/bootstrap-sass-twbs/assets/javascripts/bootstrap.min.js
 ```
+
+###Browsersync
+When a project comes to the point in it's life cycle that you want to start serving the prototype and styleguide through Drupal you need to make the following changes to the Gruntfile.js:
+
+In the 'browserSync' section remove: 
+```
+server: {
+  baseDir: "./build"
+},
+```
+and replace with: 
+```
+files: ["./build/styles/*.css"],
+proxy: "my.local",
+```
+Obviously 'my.local' needs to be replaced with the url of your local site. 
+
+Note that initial page load and navigation can be slow but the reload is quite quick (after Metalsmith build) and scroll syncing works nicely. 
