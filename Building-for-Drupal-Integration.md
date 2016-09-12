@@ -34,7 +34,7 @@ scripts[] = kalastatic/assets/vendor/bootstrap-sass-twbs/assets/javascripts/boot
 ```
 
 ###Browsersync
-When a project comes to the point in it's life cycle that you want to start serving the prototype and styleguide through Drupal you need to make the following changes to the Gruntfile.js:
+When a project comes to the point in its life cycle that you want to start serving the prototype and styleguide through Drupal you need to make the following changes to the `Gruntfile.js`:
 
 In the 'browserSync' section remove: 
 ```
