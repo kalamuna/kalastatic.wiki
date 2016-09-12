@@ -24,7 +24,7 @@ env:
 Kalastatic can be set up to ingest CSS and Javascript from Drupal in order that we have parity between spaces. 
 
 ####CSS
-The Drupal theme can just reference the CSS file built by Kalastatic in order to bring in all the styles. In some cases it may be desirable for the theme to have more control. In this case the theme can provide it's own Sass compilation and reference individual components from within Kalastatic's src folder as they are required.
+The Drupal theme can just reference the CSS file built by Kalastatic in order to bring in all the styles. This file is usually `build/styles/main.css`. In some cases it may be desirable for the theme to have more control. In this case the theme can provide it's own Sass compilation and reference individual components from within Kalastatic's src folder as they are required.
 
 ####Javascript
 It's a good idea—once Kalastatic is living inside of Drupal—for all scripts be added by the theme (via .info file or drupal_add_js()) and it will then get pulled into the prototype/style guide automagically. For example:
@@ -45,8 +45,6 @@ server: {
 and replace with: 
 ```
 files: ["./build/styles/*.css"],
-proxy: "my.local",
+proxy: "my.dev",
 ```
-Obviously 'my.local' needs to be replaced with the url of your local site. For more information on these settings, see the [BrowserSync + Grunt documentation](https://www.browsersync.io/docs/grunt).
-
-Note that initial page load and navigation can be slow but the reload is quite quick (after Metalsmith build) and scroll syncing works nicely. 
+Obviously 'my.dev' needs to be replaced with the url of your local site. For more information on these settings, see the [BrowserSync + Grunt documentation](https://www.browsersync.io/docs/grunt). Note that there seems to be some sort of bug between BrowserSync and OSX where the use of the extension `.local` causes the page to load extremely slowly. Using `.dev` seems to work, other extensions may also be fine. See http://stackoverflow.com/questions/24807786/browsersync-extremely-slow for more info. 
