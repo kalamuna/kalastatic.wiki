@@ -48,3 +48,5 @@ files: ["./build/styles/*.css"],
 proxy: "my.dev",
 ```
 Obviously 'my.dev' needs to be replaced with the url of your local site. For more information on these settings, see the [BrowserSync + Grunt documentation](https://www.browsersync.io/docs/grunt). Note that there seems to be some sort of bug between BrowserSync and OSX where the use of the extension `.local` causes the page to load extremely slowly. Using `.dev` seems to work, other extensions may also be fine. See http://stackoverflow.com/questions/24807786/browsersync-extremely-slow for more info. 
+
+After you have made the changes to your Gruntfile.js you need to enable the Drupal BrowserSync module (https://www.drupal.org/project/browsersync) and then enable Browsersync for the active theme on the theme settings page (`admin/appearance/settings/*theme_name*`). 
