@@ -47,6 +47,6 @@ and replace with:
 files: ["./build/styles/*.css"],
 proxy: "my.local",
 ```
-Obviously 'my.local' needs to be replaced with the url of your local site. 
+Obviously 'my.local' needs to be replaced with the url of your local site. For more information on these settings, see the [BrowserSync + Grunt documentation](https://www.browsersync.io/docs/grunt).
 
 Note that initial page load and navigation can be slow but the reload is quite quick (after Metalsmith build) and scroll syncing works nicely. 
