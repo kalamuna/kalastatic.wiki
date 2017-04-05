@@ -1,1 +1,1 @@
-See [Kalastatic Documentation on ReadTheDocs](http://kalastatic.readthedocs.io/en/1.0.0-alpha1/).
+See [Kalastatic Documentation on ReadTheDocs](http://kalastatic.readthedocs.io).
