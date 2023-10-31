@@ -37,7 +37,7 @@ Check which version of Kalastatic you're using, and target a version represented
 
 ## Twig Debugging
 
-Make sure Twig builds correctly. The following is a simple example of a Twig page using a variable. It could live at `pages/index.html.twig`...
+The following is a simple example of debugging Twig templates. It could live at `pages/index.html.twig`...
 
 ``` twig
 {% set text = 'Hello World!' %}
@@ -48,6 +48,11 @@ Make sure Twig builds correctly. The following is a simple example of a Twig pag
 </head>
 <body>
 <h1>{{ text }}</h1>
+
+<code>
+{{ dump(text) }}
+</code>
+
 </body>
 </html>
 ```
